@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ragab\\source\\repos\\OOP Session04\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1D81E32B-C592-41DA-8BE5-A4F7290FC1BC}|OOP Session04\\OOP Session04.csproj|c:\\users\\ragab\\source\\repos\\oop session04\\oop session04\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D81E32B-C592-41DA-8BE5-A4F7290FC1BC}|OOP Session04\\OOP Session04.csproj|solutionrelative:oop session04\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ragab\\source\\repos\\OOP Session04\\OOP Session04\\Program.cs",
+              "RelativeDocumentMoniker": "OOP Session04\\Program.cs",
+              "ToolTip": "C:\\Users\\Ragab\\source\\repos\\OOP Session04\\OOP Session04\\Program.cs",
+              "RelativeToolTip": "OOP Session04\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T09:57:44.239Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
